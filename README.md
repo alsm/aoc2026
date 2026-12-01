@@ -1,1 +1,1 @@
-# aoc2026
+Attempting to learn dart by doing AoC
