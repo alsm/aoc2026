@@ -1,5 +1,3 @@
-import 'package:more/tuple.dart';
-
 import '../utils/index.dart';
 
 class Day02 {
