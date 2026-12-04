@@ -1,7 +1,6 @@
 import '../utils/index.dart';
 
 class Day04 {
-  static const track = <String>['r', 'o', 'y', 'g', 'b', 'v'];
   final List<String> input = InputUtil(4).getLines();
 
   bool _fits(String s, int p) => 0
